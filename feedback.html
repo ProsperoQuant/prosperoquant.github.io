@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b162a">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src https://prosquant.com; form-action 'none'; base-uri 'none'">
+<title>Contact developer</title>
+<link rel="stylesheet" href="assets/feedback.css">
+<script src="assets/feedback.js" defer></script>
+</head>
+<body>
+<main>
+<header><span aria-hidden="true">✦</span><b id="game"></b></header>
+<h1 id="heading">Contact developer</h1>
+<form autocomplete="off" id="feedback">
+<label for="message" id="prompt">Message</label>
+<textarea id="message" rows="7" required dir="auto" aria-describedby="hint count" autocapitalize="sentences"></textarea>
+<div id="count"></div>
+<p id="hint"></p>
+<button type="submit" disabled id="send">Send</button>
+</form>
+<div id="status" role="status" aria-live="polite"></div>
+<noscript>Enable JavaScript to send feedback.</noscript>
+<footer><a href="support.html" id="support">Support</a><a href="privacy.html" id="policy">Privacy</a></footer>
+</main>
+</body>
+</html>
