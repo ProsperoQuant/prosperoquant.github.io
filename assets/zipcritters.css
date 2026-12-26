@@ -18,3 +18,7 @@
 
 .zc-doc a:focus-visible{outline:3px solid #d18535;outline-offset:4px}
 .zc-form .button{margin-bottom:12px}
+.game-art-link{display:block;position:relative;flex:none;width:100%;cursor:pointer}
+.game-art-link:focus-visible{outline:3px solid var(--ink,#233d30);outline-offset:-4px}
+.game-art-link:focus-visible::after{content:"";position:absolute;inset:3px;box-shadow:0 0 0 2px #fff,0 0 0 5px var(--ink,#233d30);pointer-events:none}
+@media(hover:hover){.game-art-link:hover{filter:brightness(1.04)}}
