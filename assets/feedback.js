@@ -11,7 +11,7 @@
  const lang = Object.hasOwn(messages,locale) ? locale : 'en';
  const [title, label, submit, hint, sending, sent, failed, empty, support, privacy] = messages[lang];
  // Add another game only when its support and policy pages are ready.
- const games = {whimbolt:'Whimbolt'};
+ const games = {whimbolt:'Whimbolt',zipcritters:'ZipCritters'};
  const $ = id => document.getElementById(id);
  const form = $('feedback'), field = $('message'), send = $('send'), status = $('status');
  document.documentElement.lang = lang;
