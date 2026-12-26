@@ -7,7 +7,9 @@
   de: ['Entwickler kontaktieren','Nachricht','Senden','Wir speichern nur die Nachricht und das Spielkürzel für bis zu 30 Tage. Bitte keine persönlichen Daten angeben. Für eine Antwort wende dich an den Support.','Wird gesendet…','Gesendet','Versand nicht bestätigt. Der Text ist noch da. Bitte später erneut versuchen.','Bitte eine Nachricht mit bis zu 2000 Zeichen eingeben.','Support','Datenschutz'],
   fr: ['Écrire au développeur','Message','Envoyer','Seuls le message et le code du jeu sont conservés pendant 30 jours maximum. Évitez les données personnelles. Pour une réponse, contactez l’assistance.','Envoi…','Envoyé','Envoi non confirmé. Votre texte est toujours là. Réessayez plus tard.','Saisissez un message de 2 000 caractères maximum.','Assistance','Confidentialité']
  };
- const locale = navigator.language.split('-')[0].toLowerCase();
+ const query = new URLSearchParams(location.search);
+ const requested = query.get('game') === 'whimbolt' ? query.get('lang') : null;
+ const locale = requested && Object.hasOwn(messages,requested) ? requested : navigator.language.split('-')[0].toLowerCase();
  const lang = Object.hasOwn(messages,locale) ? locale : 'en';
  const [title, label, submit, hint, sending, sent, failed, empty, support, privacy] = messages[lang];
  // Add another game only when its support and policy pages are ready.
@@ -27,8 +29,8 @@
   return;
  }
  $('game').textContent = games[game];
- $('support').href = game+'-support.html';
- $('policy').href = game+'-privacy.html';
+ $('support').href = game+'-support.html'+(game==='whimbolt'?'?lang='+lang+'#contact':'');
+ $('policy').href = game+'-privacy.html'+(game==='whimbolt'?'?lang='+lang:'');
  send.textContent = submit;
  send.disabled = false;
  const count = () => {
