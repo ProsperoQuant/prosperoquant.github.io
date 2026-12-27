@@ -32,7 +32,7 @@ const strings={
   "Version 1.0.1 has 52 levels in five worlds. Version 1.1.0 adds 20 levels in the Dream Observatory. The back arrow takes you to the screen you came from and remembers your position in the level list.",
   "Open Worlds, then the daily challenge. Turn reminders on or off there. If alerts are missing, also check Hauntlets in your device’s notification settings.",
   "In the Shop, choose Restore Purchases with the Apple Account used to subscribe. Manage renewal or cancel in your Apple Account settings.",
-  "In 1.1.0 you can earn coins or buy packs of 500, 1,700 or 3,200. Use them for extra help, early access to levels or cosmetic items. Choose a purchased walker in Shop → City. Restoring the subscription does not credit coins again. Use the same iCloud account to sync your wallet.",
+  "In 1.1.0 you can earn coins or buy packs of 500, 1,700 or 3,200. Use them for extra help, early access to levels or cosmetic items.",
   "In 1.1.0 open Settings → Contact developer. You can also use the form below. Leave out personal details. For a reply, email support with your device, OS version, world and level.",
   "For iPhone and iPad · 1.0.1 and 1.1.0 · Updated 27 December 2026",
   "No player account is required. Progress, settings, the album and challenge history are stored locally. Recent app opening times help schedule local notifications. Manage reminders in Worlds → Daily challenge. These records are not sent to the developer.",
@@ -42,7 +42,13 @@ const strings={
   "Apple processes payments and renewals. The game verifies transactions using StoreKit. Manage subscriptions in your Apple Account. The developer receives no card details and transactions are not sent to a developer server.",
   "Version 1.1.0 keeps a wallet in the device Keychain. When available, Apple’s private iCloud database syncs the wallet, including purchase identifiers, reward records, spending, paid level unlocks and cosmetic ownership. This prevents duplicate credits. Current gameplay and equipped items remain local. A local copy works offline. Deleting the app may leave Keychain and iCloud records intact.",
   "The form sends the game code and your message to prosquant.com for game improvements. We keep them for up to 30 days. Leave out personal details. For a reply, email support.",
-  "Local game data remains until removed and may be included in device backups. Apple and Google describe their retention and your rights in the links below. For privacy questions or requests, email the developer."
+  "Local game data remains until removed and may be included in device backups. Apple and Google describe their retention and your rights in the links below. For privacy questions or requests, email the developer.",
+  "Hauntlets: Ghost Sort Puzzle",
+  "Shop and annual pass",
+  "Open the cart on the main menu. The annual pass removes automatic ads. In 1.1.0 it includes unlimited hints, three shuffles per campaign level, three magnets per Observatory level and 10% off cosmetic items. Daily challenges have their own rules.",
+  "In 1.1.0, once free uses run out, a hint costs 100 coins, a shuffle 200 and a magnet 300. Early access to a level costs 500. You can also play the levels in order for free. A balloon seller or pastry chef costs 1,200 coins each. Choose one in the City tab to see them in all 12 city levels.",
+  "Restore purchases",
+  "Keep the same iCloud account to sync your balance, purchases and paid level access. If a payment is pending, reconnect and reopen the game before trying again. Your current game and outfit choices stay on your device."
  ],
  "ru": [
   "К содержанию",
@@ -71,12 +77,12 @@ const strings={
   "Связаться по почте",
   "Как Google использует данные из приложений партнёров",
   "Реклама с ограничениями",
-  "Переставляйте духов между полками и собирайте одинаковых вместе. У каждого мира свой прогресс. Проходите уровни по порядку или возвращайтесь к любимым.",
+  "Переставляй духов между полками и собирай одинаковых вместе. У каждого мира свой прогресс. Проходи уровни по порядку или возвращайся к любимым.",
   "В версии 1.0.1 доступны 52 уровня в пяти мирах. В 1.1.0 добавляется «Обсерватория снов» с 20 уровнями. Стрелка в игре возвращает на предыдущий экран и сохраняет место в ленте уровней.",
-  "На экране миров откройте ежедневное испытание. Там можно включить и выключить напоминания. Если они не приходят, проверьте разрешение для Hauntlets в настройках уведомлений устройства.",
-  "В магазине нажмите «Восстановить покупки» с тем же Аккаунтом Apple, с которого оформили подписку. Управлять продлением и отменить подписку можно в настройках аккаунта.",
-  "В версии 1.1.0 монеты можно заработать в игре или купить наборами по 500, 1 700 и 3 200. Тратьте их на помощь, досрочное открытие уровней и оформление. Купленного прохожего выберите в разделе «Город» магазина. При восстановлении подписки монеты повторно не начисляются. Для синхронизации кошелька используйте один аккаунт iCloud.",
-  "В версии 1.1.0 откройте «Настройки» → «Написать разработчику». Можно также воспользоваться формой ниже. Не указывайте личные данные. Если нужен ответ, напишите по почте и укажите устройство, версию системы, мир и уровень.",
+  "На экране миров открой ежедневное испытание. Там можно включить и выключить напоминания. Если они не приходят, проверь разрешение для Hauntlets в настройках уведомлений устройства.",
+  "В магазине нажми «Восстановить покупки» с тем же Аккаунтом Apple, с которого оформлялась подписка. Управлять продлением и отменить подписку можно в настройках аккаунта.",
+  "В версии 1.1.0 монеты можно заработать в игре или купить наборами по 500, 1 700 и 3 200. Трать их на помощь, досрочное открытие уровней и оформление.",
+  "В версии 1.1.0 открой «Настройки» → «Написать разработчику». Можно также воспользоваться формой ниже. Не указывай личные данные. Если нужен ответ, напиши по почте и укажи устройство, версию системы, мир и уровень.",
   "Для iPhone и iPad · 1.0.1 и 1.1.0 · Обновлено 27 декабря 2026 г.",
   "Игровая учётная запись не нужна. Прогресс, настройки, альбом и история испытаний хранятся на устройстве. Время недавних запусков помогает выбрать момент для локального уведомления. Напоминания можно отключить в ежедневном испытании на экране миров. Эти сведения не отправляются разработчику.",
   "Hauntlets использует Google Mobile Ads и Google User Messaging Platform. В игре запрашивается реклама с ограничениями, отключены персонализация и собственный идентификатор издателя Google. Игра не запрашивает доступ к рекламному идентификатору Apple и геопозиции устройства. Google может определить примерное местоположение по IP-адресу.",
@@ -85,7 +91,13 @@ const strings={
   "Apple обрабатывает платежи и продление подписки. Игра проверяет покупки через StoreKit. Управление подпиской доступно в Аккаунте Apple. Разработчик не получает данные карт. Сведения о транзакциях не отправляются на сервер разработчика.",
   "В 1.1.0 кошелёк хранится в Связке ключей устройства. При доступности iCloud его закрытая база синхронизирует кошелёк, в том числе идентификаторы покупок, записи о наградах и расходах, купленные открытия уровней и права на оформление. Это защищает от повторного начисления. Текущая партия и выбор оформления остаются на устройстве. Без связи работает локальная копия. При удалении игры записи в Связке ключей и iCloud могут сохраниться.",
   "Форма отправляет код игры и текст сообщения на prosquant.com для улучшения игры. Храним их до 30 дней. Не указывайте личные данные. Для получения ответа напишите в поддержку по почте.",
-  "Локальные данные игры хранятся до удаления и могут входить в резервные копии. Условия хранения и ваши права описаны в документах Apple и Google ниже. Вопросы и запросы о конфиденциальности можно отправить разработчику по почте."
+  "Локальные данные игры хранятся до удаления и могут входить в резервные копии. Условия хранения и ваши права описаны в документах Apple и Google ниже. Вопросы и запросы о конфиденциальности можно отправить разработчику по почте.",
+  "Hauntlets: Сортировка духов",
+  "Магазин и годовая подписка",
+  "Нажми на корзину в главном меню. Подписка убирает автоматическую рекламу. В 1.1.0 она даёт безлимитные подсказки, три перемешивания на уровень кампании, три магнита на уровень Обсерватории и скидку 10% на оформление. У ежедневных испытаний свои правила.",
+  "В 1.1.0 после бесплатных зарядов подсказка стоит 100 монет, перемешивание — 200, магнит — 300. Открыть уровень досрочно можно за 500 монет, а пройти уровни по порядку — бесплатно. Продавец шаров и кондитер стоят по 1 200 монет. Выбери одного из них во вкладке «Город», и он появится на всех 12 уровнях города.",
+  "Восстановление покупок",
+  "Для синхронизации баланса, покупок и досрочно открытых уровней используй тот же аккаунт iCloud. Если платёж ещё обрабатывается, проверь подключение и снова открой игру перед повторной покупкой. Текущая партия и выбранные наряды остаются на устройстве."
  ],
  "fr": [
   "Aller au contenu",
@@ -118,7 +130,7 @@ const strings={
   "La version 1.0.1 propose 52 niveaux dans cinq mondes. La version 1.1.0 ajoute les 20 niveaux de l’Observatoire des rêves. La flèche de retour ramène à l’écran précédent et conserve votre position dans la liste.",
   "Sur l’écran des mondes, ouvrez le défi quotidien pour activer ou désactiver les rappels. Si vous ne les recevez pas, vérifiez les notifications de Hauntlets dans les réglages de l’appareil.",
   "Dans la boutique, restaurez les achats avec le compte Apple utilisé pour l’abonnement. Gérez le renouvellement ou résiliez l’abonnement dans les réglages du compte.",
-  "En 1.1.0, gagnez des pièces ou achetez des lots de 500, 1 700 ou 3 200. Échangez-les contre des aides, un accès anticipé aux niveaux ou des objets décoratifs. Sélectionnez un passant acheté dans la section Ville de la boutique. Restaurer l’abonnement ne recrédite pas les pièces. Synchronisez le portefeuille avec le même compte iCloud.",
+  "En 1.1.0, gagnez des pièces ou achetez des lots de 500, 1 700 ou 3 200. Échangez-les contre des aides, un accès anticipé aux niveaux ou des objets décoratifs.",
   "En 1.1.0, contactez le développeur depuis les réglages ou via le formulaire ci-dessous. N’indiquez aucune donnée personnelle. Pour obtenir une réponse, envoyez un e-mail en précisant votre appareil, la version du système, le monde et le niveau.",
   "Pour iPhone et iPad · 1.0.1 et 1.1.0 · Mise à jour le 27 décembre 2026",
   "Aucun compte de jeu n’est requis. La progression, les réglages, l’album et l’historique des défis restent sur l’appareil. Les heures d’ouverture récentes servent à planifier les notifications locales. Gérez les rappels dans le défi quotidien de l’écran des mondes. Ces données ne sont pas envoyées au développeur.",
@@ -128,7 +140,13 @@ const strings={
   "Apple traite les paiements et renouvellements. Le jeu vérifie les transactions avec StoreKit. Gérez les abonnements dans votre compte Apple. Le développeur ne reçoit pas vos données bancaires. Les transactions ne sont pas envoyées à son serveur.",
   "En 1.1.0, le portefeuille est enregistré dans le trousseau de l’appareil. Si possible, la base privée iCloud synchronise les identifiants d’achat, les récompenses, les dépenses, les niveaux débloqués contre paiement et les objets acquis pour éviter les doubles crédits. La partie en cours et les objets équipés restent sur l’appareil. Une copie locale fonctionne hors ligne. Les données du trousseau et d’iCloud peuvent subsister après la désinstallation.",
   "Le formulaire transmet le code du jeu et votre message à prosquant.com pour améliorer le jeu. Nous les conservons 30 jours au maximum. Omettez toute donnée personnelle. Pour une réponse, écrivez à l’assistance par e-mail.",
-  "Les données locales restent jusqu’à leur suppression et peuvent figurer dans des sauvegardes. Les liens ci-dessous détaillent la conservation par Apple et Google et vos droits. Envoyez vos demandes de confidentialité au développeur par e-mail."
+  "Les données locales restent jusqu’à leur suppression et peuvent figurer dans des sauvegardes. Les liens ci-dessous détaillent la conservation par Apple et Google et vos droits. Envoyez vos demandes de confidentialité au développeur par e-mail.",
+  "Hauntlets : Triez les esprits",
+  "Boutique et pass annuel",
+  "Touchez le panier du menu principal. Le pass annuel supprime les publicités automatiques. En 1.1.0, il offre des indices illimités, trois mélanges par niveau de campagne, trois aimants par niveau de l’Observatoire et 10 % de réduction sur les objets décoratifs. Les défis quotidiens ont leurs propres règles.",
+  "En 1.1.0, une fois les aides gratuites épuisées, un indice coûte 100 pièces, un mélange 200 et un aimant 300. Débloquer un niveau en avance coûte 500 pièces. Jouer dans l’ordre est gratuit. Le marchand de ballons et la pâtissière coûtent chacun 1 200 pièces. Choisissez un invité dans l’onglet Ville pour les 12 niveaux de la ville.",
+  "Restaurer les achats",
+  "Utilisez le même compte iCloud pour synchroniser votre solde, vos achats et vos niveaux débloqués avec des pièces. Si un paiement est en attente, vérifiez la connexion et relancez le jeu avant de réessayer. La partie et les tenues choisies restent sur l’appareil."
  ],
  "de": [
   "Zum Inhalt",
@@ -161,7 +179,7 @@ const strings={
   "Version 1.0.1 umfasst 52 Level in fünf Welten. Mit 1.1.0 kommen 20 Level in der Traumsternwarte hinzu. Der Zurück-Pfeil führt zur vorherigen Ansicht und merkt sich die Position in der Levelliste.",
   "Öffne die tägliche Herausforderung in der Weltenauswahl. Dort kannst du Erinnerungen ein- und ausschalten. Prüfe bei fehlenden Hinweisen auch die Mitteilungseinstellungen für Hauntlets auf deinem Gerät.",
   "Stelle die Käufe im Shop mit dem Apple Account wieder her, mit dem du das Abo abgeschlossen hast. Die Verlängerung kannst du in den Accounteinstellungen verwalten oder kündigen.",
-  "In 1.1.0 kannst du Münzen verdienen oder Pakete mit 500, 1.700 oder 3.200 Münzen kaufen. Nutze sie für Spielhilfen, frühzeitigen Zugang zu Leveln oder Dekorationen. Gekaufte Passanten findest du im Shop unter Stadt. Die Wiederherstellung des Abos schreibt keine Münzen erneut gut. Nutze denselben iCloud-Account für den Abgleich.",
+  "In 1.1.0 kannst du Münzen verdienen oder Pakete mit 500, 1.700 oder 3.200 Münzen kaufen. Nutze sie für Spielhilfen, frühzeitigen Zugang zu Leveln oder Dekorationen.",
   "Ab 1.1.0 erreichst du den Entwickler in den Einstellungen oder über das Formular unten. Lass persönliche Angaben weg. Wenn du eine Antwort möchtest, nenne in einer E-Mail dein Gerät, die Systemversion, die Welt und das Level.",
   "Für iPhone und iPad · 1.0.1 und 1.1.0 · Aktualisiert am 27. Dezember 2026",
   "Ein Spielkonto ist nicht erforderlich. Fortschritt, Einstellungen, Album und bisherige Herausforderungen bleiben auf dem Gerät. Anhand der letzten Startzeiten werden lokale Mitteilungen geplant. Verwalte Erinnerungen in der täglichen Herausforderung der Weltenauswahl. Diese Daten gehen nicht an den Entwickler.",
@@ -171,7 +189,13 @@ const strings={
   "Apple verarbeitet Zahlungen und Verlängerungen. Das Spiel prüft Transaktionen über StoreKit. Abos verwaltest du in deinem Apple Account. Der Entwickler erhält keine Kartendaten. Transaktionen gehen nicht an seinen Server.",
   "Ab 1.1.0 liegt die Geldbörse im Schlüsselbund. Wenn verfügbar, synchronisiert die private iCloud-Datenbank Kaufkennungen, Belohnungen, Ausgaben, bezahlte Freischaltungen und erworbene Designs, um doppelte Gutschriften zu vermeiden. Die laufende Partie und die aktive Auswahl bleiben lokal. Offline steht eine lokale Kopie bereit. Nach dem Löschen der App können Daten im Schlüsselbund und in iCloud verbleiben.",
   "Das Formular sendet die Spielkennung und deinen Text zur Spielverbesserung an prosquant.com. Wir speichern beides bis zu 30 Tage. Lass persönliche Angaben weg. Für eine Antwort schreibe dem Support eine E-Mail.",
-  "Lokale Daten bleiben bis zum Löschen gespeichert und können in Backups enthalten sein. Die verlinkten Hinweise von Apple und Google erläutern Speicherfristen und deine Rechte. Datenschutzanfragen kannst du per E-Mail an den Entwickler richten."
+  "Lokale Daten bleiben bis zum Löschen gespeichert und können in Backups enthalten sein. Die verlinkten Hinweise von Apple und Google erläutern Speicherfristen und deine Rechte. Datenschutzanfragen kannst du per E-Mail an den Entwickler richten.",
+  "Hauntlets: Geister sortieren",
+  "Shop und Jahrespass",
+  "Tippe im Hauptmenü auf den Einkaufswagen. Der Jahrespass entfernt automatische Werbung. In 1.1.0 erhältst du unbegrenzte Tipps, dreimal Mischen pro Kampagnenlevel, drei Magnete pro Level der Sternwarte und 10 % Rabatt auf kosmetische Artikel. Für tägliche Herausforderungen gelten eigene Regeln.",
+  "Sind die kostenlosen Hilfen in 1.1.0 verbraucht, kostet ein Tipp 100 Münzen, Mischen 200 und ein Magnet 300. Ein Level vorzeitig freizuschalten kostet 500. Der Reihe nach spielst du kostenlos. Ballonverkäufer und Konditorin kosten je 1.200 Münzen. Wähle in der Rubrik Stadt einen Gast für alle zwölf Stadtlevel.",
+  "Käufe wiederherstellen",
+  "Verwende denselben iCloud-Account für den Abgleich von Guthaben, Käufen und bezahlten Freischaltungen. Prüfe bei ausstehender Zahlung deine Verbindung und öffne das Spiel erneut, bevor du es noch einmal versuchst. Die laufende Partie und die gewählte Kleidung bleiben auf dem Gerät."
  ],
  "es": [
   "Ir al contenido",
@@ -204,7 +228,7 @@ const strings={
   "La versión 1.0.1 incluye 52 niveles en cinco mundos. La 1.1.0 añade 20 niveles en el Observatorio de sueños. La flecha de regreso te devuelve a la pantalla anterior y conserva tu posición en la lista.",
   "Abre el reto diario desde la pantalla de mundos para activar o desactivar los recordatorios. Si no llegan, comprueba los permisos de Hauntlets en los ajustes de notificaciones del dispositivo.",
   "En la tienda, restaura las compras con la cuenta de Apple con la que te suscribiste. Gestiona la renovación o cancela la suscripción en los ajustes de tu cuenta.",
-  "En la versión 1.1.0 puedes ganar monedas o comprar paquetes de 500, 1700 o 3200. Úsalas para obtener ayudas, acceder antes a niveles o personalizar el juego. Elige al transeúnte que hayas comprado en Ciudad, en la tienda. Restaurar la suscripción no vuelve a abonar las monedas. Usa la misma cuenta de iCloud para sincronizar el saldo.",
+  "En la versión 1.1.0 puedes ganar monedas o comprar paquetes de 500, 1700 o 3200. Úsalas para obtener ayudas, acceder antes a niveles o personalizar el juego.",
   "En 1.1.0 puedes contactar con el desarrollador desde los ajustes o usar el formulario de abajo. Omite los datos personales. Para recibir una respuesta, escribe por correo e indica el dispositivo, la versión del sistema, el mundo y el nivel.",
   "Para iPhone y iPad · 1.0.1 y 1.1.0 · Actualizado el 27 de diciembre de 2026",
   "No se necesita una cuenta de juego. El progreso, los ajustes, el álbum y el historial de retos se guardan en el dispositivo. Las últimas horas de apertura sirven para programar avisos locales. Gestiona los recordatorios en el reto diario de la pantalla de mundos. Estos datos no se envían al desarrollador.",
@@ -214,7 +238,13 @@ const strings={
   "Apple procesa los pagos y las renovaciones. El juego verifica las transacciones mediante StoreKit. Gestiona las suscripciones en tu cuenta de Apple. El desarrollador no recibe los datos de la tarjeta y las transacciones no se envían a su servidor.",
   "En la versión 1.1.0 el monedero se guarda en el llavero del dispositivo. Cuando está disponible, la base privada de iCloud sincroniza identificadores de compras, recompensas, gastos, niveles desbloqueados con monedas y objetos adquiridos para evitar abonos duplicados. La partida actual y los objetos equipados quedan en el dispositivo. Sin conexión funciona una copia local. Al eliminar la app pueden quedar datos en el llavero y en iCloud.",
   "El formulario envía el código del juego y tu mensaje a prosquant.com para mejorar el juego. Se conservan hasta 30 días. Omite los datos personales. Si quieres una respuesta, escribe a soporte por correo.",
-  "Los datos locales permanecen hasta que se eliminan y pueden incluirse en copias de seguridad. Apple y Google explican la conservación y tus derechos en los enlaces de abajo. Para consultas de privacidad, escribe al desarrollador por correo."
+  "Los datos locales permanecen hasta que se eliminan y pueden incluirse en copias de seguridad. Apple y Google explican la conservación y tus derechos en los enlaces de abajo. Para consultas de privacidad, escribe al desarrollador por correo.",
+  "Hauntlets: Ordena fantasmas",
+  "Tienda y pase anual",
+  "Toca el carrito del menú principal. El pase anual elimina los anuncios automáticos. En la versión 1.1.0 incluye pistas ilimitadas, tres mezclas por nivel de campaña, tres imanes por nivel del Observatorio y un 10 % de descuento en artículos decorativos. Los retos diarios tienen sus propias reglas.",
+  "En 1.1.0, tras agotar los usos gratuitos, una pista cuesta 100 monedas, una mezcla 200 y un imán 300. Adelantar un nivel cuesta 500. Jugar en orden es gratis. El vendedor de globos y la pastelera cuestan 1200 monedas cada uno. Elige uno en Ciudad para verlo en los 12 niveles de la ciudad.",
+  "Restaurar compras",
+  "Usa la misma cuenta de iCloud para sincronizar el saldo, las compras y los niveles abiertos con monedas. Si hay un pago pendiente, comprueba la conexión y vuelve a abrir el juego antes de repetir la compra. La partida y los atuendos elegidos se guardan en el dispositivo."
  ]
 };
 
@@ -231,12 +261,7 @@ for (const link of document.querySelectorAll('a[data-locale]')) {
  url.searchParams.set('lang',lang);
  link.href=url.href;
 }
-const picker = document.getElementById('language');
-picker.value=lang;
-picker.addEventListener('change',()=>{
- const url=new URL(location.href);
- url.searchParams.set('lang',picker.value);
- location.assign(url.href);
-});
-picker.parentElement.hidden=false;
+for (const link of document.querySelectorAll('a[lang]')) {
+ if(link.lang===lang){link.setAttribute('aria-current','page');link.style.fontWeight='bold';}
+}
 })();
