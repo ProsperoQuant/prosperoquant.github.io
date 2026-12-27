@@ -29,8 +29,8 @@
   return;
  }
  $('game').textContent = games[game];
- $('support').href = game+'-support.html'+(game==='whimbolt'?'?lang='+lang+'#contact':'');
- $('policy').href = game+'-privacy.html'+(game==='whimbolt'?'?lang='+lang:'');
+ $('support').href = game+'-support.html'+((game==='whimbolt'||game==='hauntlets')?'?lang='+lang+'#contact':'');
+ $('policy').href = game+'-privacy.html'+((game==='whimbolt'||game==='hauntlets')?'?lang='+lang:'');
  send.textContent = submit;
  send.disabled = false;
  const count = () => {
