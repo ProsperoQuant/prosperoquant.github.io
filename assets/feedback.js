@@ -8,12 +8,12 @@
   fr: ['Écrire au développeur','Message','Envoyer','Seuls le message et le code du jeu sont conservés pendant 30 jours maximum. Évitez les données personnelles. Pour une réponse, contactez l’assistance.','Envoi…','Envoyé','Envoi non confirmé. Votre texte est toujours là. Réessayez plus tard.','Saisissez un message de 2 000 caractères maximum.','Assistance','Confidentialité']
  };
  const query = new URLSearchParams(location.search);
- const requested = query.get('game') === 'whimbolt' ? query.get('lang') : null;
+ const requested = ['whimbolt','hauntlets'].includes(query.get('game')) ? query.get('lang') : null;
  const locale = requested && Object.hasOwn(messages,requested) ? requested : navigator.language.split('-')[0].toLowerCase();
  const lang = Object.hasOwn(messages,locale) ? locale : 'en';
  const [title, label, submit, hint, sending, sent, failed, empty, support, privacy] = messages[lang];
  // Add another game only when its support and policy pages are ready.
- const games = {whimbolt:'Whimbolt',zipcritters:'ZipCritters'};
+ const games = {whimbolt:'Whimbolt',zipcritters:'ZipCritters',hauntlets:'Hauntlets'};
  const $ = id => document.getElementById(id);
  const form = $('feedback'), field = $('message'), send = $('send'), status = $('status');
  document.documentElement.lang = lang;
